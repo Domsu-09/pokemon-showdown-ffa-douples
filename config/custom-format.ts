@@ -5,6 +5,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 	},
     {
         name: "Absolute Pure Hackmons",
+		 desc: `Anything directly hackable onto a set (EVs, IVs, forme, ability, item, and move) and is usable in local battles is allowed.`,
         mod: 'gen9',
 		 gameType: 'doubles'
         ruleset: [
